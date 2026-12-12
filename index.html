@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Chethan Gowda P</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo">CG<span>.</span></a>
+      <button class="nav-toggle" aria-label="Toggle menu">&#9776;</button>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="resume.html">Resume</a>
+        <a href="biodata.html">Bio-data</a>
+        <a href="contact.html">Contact</a>
+        <button id="themeToggle" class="theme-btn" title="Toggle dark mode">&#9790;</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <img src="images/profile.svg" alt="Profile photo of Chethan Gowda P" class="avatar">
+        <div>
+          <p class="eyebrow">Hello, I am</p>
+          <h1>Chethan Gowda P</h1>
+          <p class="typed" id="typed"></p>
+          <p class="lead">B.E. Computer Science and Engineering student at Bangalore Institute of Technology, Bengaluru. I like applying programming, problem-solving and analytical skills to practical projects, especially in Python and machine learning.</p>
+          <div class="btn-row">
+            <a href="resume.html" class="btn">View Resume</a>
+            <a href="biodata.html" class="btn btn-outline">View Bio-data</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container">
+      <h2 class="section-title">Quick Highlights</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>&#127891; B.E. (CSE)</h3>
+          <p>Bangalore Institute of Technology, 5th semester. CGPA <span class="counter" data-target="7">0</span></p>
+        </div>
+        <div class="card">
+          <h3>&#128218; PUC</h3>
+          <p>Presidency PU College, Sira. Scored <span class="counter" data-target="94.6">0</span>%</p>
+        </div>
+        <div class="card">
+          <h3>&#128187; Projects</h3>
+          <p><span class="counter" data-target="3">0</span> projects, including a Sales Revenue Prediction System</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Chethan Gowda P (1BI24CS038) | Web Technology Lab (BCSL504)</p>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

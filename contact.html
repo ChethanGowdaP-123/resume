@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Chethan Gowda P</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo">CG<span>.</span></a>
+      <button class="nav-toggle" aria-label="Toggle menu">&#9776;</button>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="resume.html">Resume</a>
+        <a href="biodata.html">Bio-data</a>
+        <a href="contact.html">Contact</a>
+        <button id="themeToggle" class="theme-btn" title="Toggle dark mode">&#9790;</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page">
+    <h1>Contact Me</h1>
+    <div class="contact-grid">
+      <div class="sheet">
+        <h3>Get in touch</h3>
+        <p>&#9993; <a href="mailto:chethangowdap05@gmail.com">chethangowdap05@gmail.com</a></p>
+        <p>&#9742; <a href="tel:+918792423264">+91 87924 23264</a></p>
+        <p>&#128205; Maruthi Nagar, Tumkur – 572102</p>
+        <p>&#127979; Bangalore Institute of Technology, Bengaluru</p>
+        <p>&#128279; <a href="https://github.com/ChethanGowdaP-123" target="_blank">github.com/ChethanGowdaP-123</a></p>
+      </div>
+
+      <form id="contactForm" class="sheet" novalidate>
+        <h3>Send a message</h3>
+        <label>Name <input type="text" id="cName"></label>
+        <small class="err" id="cNameErr"></small>
+        <label>Email <input type="email" id="cEmail"></label>
+        <small class="err" id="cEmailErr"></small>
+        <label>Message <textarea id="cMsg" rows="4"></textarea></label>
+        <small class="err" id="cMsgErr"></small>
+        <button type="submit" class="btn">Send</button>
+        <p id="cSuccess" class="success" style="display:none"></p>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Chethan Gowda P (1BI24CS038) | Web Technology Lab (BCSL504)</p>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
